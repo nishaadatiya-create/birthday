@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday My Love ❤️</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        body{
+            overflow:hidden;
+            background: linear-gradient(-45deg, #ff4e50, #fc913a, #f9d423, #e1f5c4);
+            background-size: 400% 400%;
+            animation: gradient 10s ease infinite;
+            height:100vh;
+            color:white;
+        }
+
+        @keyframes gradient{
+            0%{background-position:0% 50%;}
+            50%{background-position:100% 50%;}
+            100%{background-position:0% 50%;}
+        }
+        .container{
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+            text-align:center;
+            position:relative;
+            z-index:2;
+        }
+
+        h1{
+            font-size:4rem;
+            text-shadow:0 0 20px #fff;
+            animation: glow 2s infinite alternate;
+        }
+        @keyframes glow{
+            from{ text-shadow:0 0 10px white; }
+            to{ text-shadow:0 0 30px pink; }
+        }
+
+        .message{
+            margin-top:20px;
+            font-size:1.4rem;
+            width:70%;
+            line-height:1.8;
+        }
+
+        .slider{
+            width:320px;
+            height:320px;
+            margin-top:30px;
+            position:relative;
+            overflow:hidden;
+            border-radius:25px;
+            box-shadow:0 0 30px rgba(255,255,255,0.8);
+        }
+        .slides{
+            display:flex;
+            width:200%;
+            animation: slide 8s infinite;
+        }
+
+        .slides img{
+            width:320px;
+            height:320px;
+            object-fit:cover;
+        }
+
+        @keyframes slide{
+            0%{transform:translateX(0);}
+            45%{transform:translateX(0);}
+            50%{transform:translateX(-320px);}
+            95%{transform:translateX(-320px);}
+            100%{transform:translateX(0);}
+        }
+
+        .btn{
+            margin-top:30px;
+            padding:15px 30px;
+            border:none;
+            border-radius:50px;
+            background:white;
+            color:#ff4e50;
+            font-size:1rem;
+            cursor:pointer;
+            transition:0.3s;
+            font-weight:bold;
+        }
+
+        .btn:hover{
+            transform:scale(1.1);
+            background:pink;
+            color:white;
+        }
+
+        .heart{
+            position:absolute;
+            color:pink;
+             font-size:25px;
+            animation: float 6s linear infinite;
+            opacity:0.7;
+        }
+         @keyframes float{
+            0%{
+                transform:translateY(100vh) scale(0);
+            }
+            100%{
+                transform:translateY(-10vh) scale(1.5);
+            }
+        }
+
+    </style>
+</head>
+<body>
+     <div class="container">
+
+        <h1>Happy Birthday Prit ❤️</h1>
+
+        <div class="message">
+            You are the most beautiful part of my life ✨<br>
+            Thank you for making every day special.<br>
+            I hope this little surprise makes you smile today 💖
+            
+        </div>
+
+
+
+
+
+
+        
+        <div class="slider">
+            <div class="slides">
+                <img src="{{ url_for('static', filename='images1.jpeg') }}">
+                <img src="{{ url_for('static', filename='images2.jpeg') }}">
+            </div>
+        </div>
+
+        <button class="btn" onclick="document.getElementById('song').play()">
+            Play Our Song 🎵
+        </button>
+
+        <audio id="song" controls>
+            <source src="{{ url_for('static', filename='music.mp3') }}" type="audio/mp3">
+        </audio>
+
+    </div>
+
+    <script>
+
+        function playMusic(){
+            document.getElementById('song').play();
+        }
+
+        function createHeart(){
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.innerHTML = '💖';
+
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = Math.random() * 3 + 3 + 's';
+
+            document.body.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 6000);
+        }
+
+        setInterval(createHeart, 300);
+
+        const messages = [
+            " HAPPIEST BIRTHDAY BABY
+            I just cant tell you k hu ketli lucky chu to have you and i am very very very happy with you
+            mari pase atyre tne deva mate ky gift notu ne paisa b you know so thought k aavu ky aapu sayd tne same i am sorry but malsu apde mari salary aave tyre ane tyre tare je levu hoy ly leje .....
+            
+            i am sorry hu tne bou bou bou heran kru kyrek kyrek to limit cross thy jay but still tu mari pr kyrey gusso ny krto ha kyrek kri de but i am ok with it 
+            
+            i am so thankful to have you because aaj sudhi aatlu saru mne koye feel ny karayu infact jyre hu tne noti gamadti still you were ane etlu odkhto noto to b 500 rs mokala hata kurti gift kri hti even though tari situation hti noti you did not care and gifted me pachi mne tari vatoo share kri hji tu mne odkhto b noto to b and then i started liking you and ee pchi kyrey ochu  na thyu 
+            olo deves jyre tu rajkot aayvo, bapre me to keva kapda perela hata , ketlu thaki gyo hto tu still tu aayvo maylo day out kyru time spend kyro and feelings vadhi gy....
+            then ahmedabad mayla e 4-5 deves ma you became part of my life like tya thi aayi atle mne hostel ma na game classes ma na game aakho deves hu busy hov still bcz mne tu joto hto e possible notu but i needed you hu ghre gy 2-3 deves still maru magaj sant na thyu 
+            aapda vache aam ky j problem nthi tu mne samje puri rite hu b kyrek kyrek samji lav bus ek time vadi babat pr lacchho thy ja che but i hope slowly w b thy jase chal muk ee badhu 
+            
+            many many happy returns of the day.... may god bless you and fulfill all your wishes 
+            Happy Birthday Prit"
+        ];
+
+        let index = 0;
+
+        setInterval(() => {
+            document.querySelector('.message').innerHTML = messages[index];
+            index = (index + 1) % messages.length;
+        }, 4000);
+
+    </script>
+
+</body>
+</html>
